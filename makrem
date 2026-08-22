@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carte de Visite Numérique</title>
+    <!-- Chargement des icônes Google Material -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <style>
+        /* Réinitialisation et styles de base */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f3f4f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 10px;
+        }
+
+        /* Conteneur principal simulant l'écran de téléphone */
+        .card-container {
+            background: linear-gradient(180deg, #0e1e5c 0%, #1a3294 100%);
+            width: 100%;
+            max-width: 400px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px 20px;
+        }
+
+        /* En-tête / Logo */
+        .logo-area {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .logo-text {
+            font-size: 1.2rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .logo-subtext {
+            font-size: 0.7rem;
+            color: #cbd5e1;
+            text-transform: uppercase;
+        }
+
+        /* Avatar (Initiales) */
+        .avatar {
+            background-color: #ffffff;
+            color: #0e1e5c;
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 2rem;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            margin-bottom: 20px;
+        }
+
+        /* Profil utilisateur */
+        .profile-info {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .profile-name {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+        .profile-title {
+            font-size: 1rem;
+            color: #93c5fd;
+        }
+
+        /* Section Boutons de contact */
+        .contact-section {
+            width: 100%;
+            margin-bottom: 35px;
+        }
+        .section-label {
+            font-size: 0.8rem;
+            font-weight: bold;
+            color: #93c5fd;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        /* Style des liens cliquables */
+        .contact-button {
+            background-color: #ffffff;
+            color: #1e293b;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .contact-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+        }
+        .btn-icon {
+            font-size: 28px;
+            margin-right: 15px;
+        }
+        .email-icon { color: #3b82f6; }
+        .whatsapp-icon { color: #22c55e; }
+
+        .btn-content {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        .btn-title {
+            font-size: 0.75rem;
+            font-weight: bold;
+            color: #64748b;
+            text-transform: uppercase;
+        }
+        .btn-value {
+            font-size: 0.95rem;
+            font-weight: 600;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .arrow-icon {
+            color: #94a3b8;
+            font-size: 20px;
+        }
+
+        /* Pied de page de l'entreprise */
+        .footer-company {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 20px;
+            width: 100%;
+            text-align: center;
+        }
+        .footer-title {
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .footer-desc {
+            font-size: 0.75rem;
+            color: #cbd5e1;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        
+        <!-- Logo -->
+        <div class="logo-area">
+            <div class="logo-text">Sts Networks</div>
+            <div class="logo-subtext">Sparking Trusted Payment</div>
+        </div>
+
+        <!-- Initiales / Photo -->
+        <div class="avatar">ME</div>
+
+        <!-- Informations Personnelles -->
+        <div class="profile-info">
+            <h1 class="profile-name">Makrem Rezgui</h1>
+            <p class="profile-title">General Resources Manager</p>
+        </div>
+
+        <!-- Liens de contact -->
+        <div class="contact-section">
+            <div class="section-label">Contact Details</div>
+            
+            <!-- Bouton Email -->
+            <a href="mailto:makram.rezgui@stsnetworks.net
+" class="contact-button">
+                <span class="material-icons btn-icon email-icon">email</span>
+                <div class="btn-content">
+                    <span class="btn-title">Email</span>
+                    <span class="btn-value">makram.rezgui@stsnetworks.net</span>
+                </div>
+                <span class="material-icons arrow-icon">chevron_right</span>
+            </a>
+
+            <!-- Bouton WhatsApp -->
+            <a href="https://wa.me" class="contact-button">
+                <span class="material-icons btn-icon whatsapp-icon">chat</span>
+                <div class="btn-content">
+                    <span class="btn-title">WhatsApp</span>
+                    <span class="btn-value">+216 29 270 720</span>
+                </div>
+                <span class="material-icons arrow-icon">chevron_right</span>
+            </a>
+        </div>
+
+        <!-- Présentation Entreprise -->
+        <div class="footer-company">
+            <div class="footer-title">Sts Networks group</div>
+            <div class="footer-desc">End-to-end Payment. Global Standards. Market-Level Simplicity.</div>
+        </div>
+
+    </div>
+
+</body>
+</html>
